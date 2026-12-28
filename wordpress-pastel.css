@@ -1,0 +1,15 @@
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap');
+:root{--cream:#FBF9FF;--warm:#F5F1FF;--sand:#EDE8FB;--sienna:#6A5AE0;--sienna-lt:#9D90F2;--sienna-dk:#5445C7;--ink:#2B2842;--ink-soft:#48446A;--muted:#645F82;--line:#E3DDF5;--font-d:'Fraunces',Georgia,serif;--font-b:'Plus Jakarta Sans',sans-serif;--rl:20px}
+header{background:rgba(255,255,255,.9)}
+.btn{text-transform:none;letter-spacing:0;border-radius:14px;font-size:.92rem;font-weight:600}
+.btn-outline{background:#fff;color:var(--ink);border-color:var(--line)}
+.wp-hero,.cta-section{background:linear-gradient(135deg,#E9E3FC,#FFE6D8 60%,#D6F3E6)}
+.wp-hero::before,.wp-hero::after,.cta-section::before{display:none}
+.wp-hero h1,.cta-section h2{color:var(--ink)}.wp-hero h1 em{color:var(--sienna)}
+.wp-hero-desc,.cta-section p{color:var(--ink-soft)}.stat-l{color:var(--muted)}
+.wp-hero-label,.project-num-label{text-transform:none;letter-spacing:.02em;font-size:.84rem;font-weight:600}
+.tech-strip{background:var(--sand)}
+.project-img-wrap{border-radius:var(--rl);box-shadow:0 20px 50px rgba(106,90,224,.16)}
+.project-num{color:rgba(106,90,224,.14)}
+.project-tech{background:#fff}
+.wp-footer{background:#E9E3FC;border-top:0}.wp-footer-copy,.wp-footer-back{color:var(--ink-soft)}
