@@ -1,0 +1,555 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<title>Sites WordPress – Yosra Hassani | Intégratrice Web</title>
+<meta name="description" content="Sites WordPress développés par Yosra Hassani, intégratrice web : sites vitrines sur mesure pour artisans, professionnels libéraux et commerces locaux."/>
+<meta name="robots" content="index, follow, max-image-preview:large"/>
+<meta name="theme-color" content="#6A5AE0"/>
+<link rel="canonical" href="https://yoss-lab.github.io/IA-portfolio/wordpress.html"/>
+<meta property="og:type" content="website"/>
+<meta property="og:url" content="https://yoss-lab.github.io/IA-portfolio/wordpress.html"/>
+<meta property="og:title" content="Sites WordPress – Yosra Hassani"/>
+<meta property="og:description" content="Sites vitrines WordPress sur mesure : couture, cave à vins, cabinet d'avocat, régulation des nuisibles, photographie."/>
+<meta property="og:image" content="https://yoss-lab.github.io/IA-portfolio/img/wp-fruit-de-la-passion.jpg"/>
+<meta property="og:locale" content="fr_TN"/>
+<meta property="og:locale:alternate" content="en_US"/>
+<meta property="og:locale:alternate" content="ar_TN"/>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"CollectionPage","name":"Sites WordPress – Yosra Hassani","url":"https://yoss-lab.github.io/IA-portfolio/wordpress.html","author":{"@id":"https://yoss-lab.github.io/IA-portfolio/#person"},"inLanguage":["fr","en","ar"],"mainEntity":{"@type":"ItemList","itemListElement":[{"@type":"ListItem","position":1,"item":{"@type":"CreativeWork","name":"Fruit de la Passion","url":"https://www.couturiere-fruitdelapassion-37.fr/","image":"https://yoss-lab.github.io/IA-portfolio/img/wp-fruit-de-la-passion.jpg","author":{"@id":"https://yoss-lab.github.io/IA-portfolio/#person"}}},{"@type":"ListItem","position":2,"item":{"@type":"CreativeWork","name":"Au Petit Caveau","url":"https://au-petit-caveau.fr","image":"https://yoss-lab.github.io/IA-portfolio/img/wp-au-petit-caveau.jpg","author":{"@id":"https://yoss-lab.github.io/IA-portfolio/#person"}}},{"@type":"ListItem","position":3,"item":{"@type":"CreativeWork","name":"Nathalie Marques Avocat","url":"https://dev.marques-avocat.ovh/","image":"https://yoss-lab.github.io/IA-portfolio/img/wp-nathalie-marques.jpg","author":{"@id":"https://yoss-lab.github.io/IA-portfolio/#person"}}},{"@type":"ListItem","position":4,"item":{"@type":"CreativeWork","name":"STOP ESOD","url":"https://www.stopesod.fr/","image":"https://yoss-lab.github.io/IA-portfolio/img/wp-stop-esod.jpg","author":{"@id":"https://yoss-lab.github.io/IA-portfolio/#person"}}},{"@type":"ListItem","position":5,"item":{"@type":"CreativeWork","name":"PhotoproCapture","url":"https://www.photoprocapture.fr/","image":"https://yoss-lab.github.io/IA-portfolio/img/wp-photoprocapture.jpg","author":{"@id":"https://yoss-lab.github.io/IA-portfolio/#person"}}}]}}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+<style>
+:root{
+  --cream:#FBF9FF;--warm-white:#F5F1FF;--sand:#EDE8FB;
+  --sienna:#6A5AE0;--sienna-lt:#9D90F2;--sienna-dk:#5445C7;
+  --ink:#2B2842;--ink-soft:#48446A;--muted:#645F82;--line:#E3DDF5;
+  --font-d:'Fraunces',Georgia,serif;
+  --font-b:'Plus Jakarta Sans',sans-serif;
+  --ease:cubic-bezier(.23,1,.32,1);
+  --r:4px;--rl:12px;--nh:88px;
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;font-size:16px}
+body{background:var(--cream);color:var(--ink);font-family:var(--font-b);font-weight:300;line-height:1.7;overflow-x:hidden;transition:opacity .18s ease}
+body.fading{opacity:0}
+::selection{background:var(--sienna);color:#fff}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+ul{list-style:none}
+::-webkit-scrollbar{width:5px}
+::-webkit-scrollbar-thumb{background:var(--sienna);border-radius:3px}
+.container{width:min(1160px,100%);padding-inline:clamp(1.5rem,5vw,5rem);margin-inline:auto}
+.section{padding-block:clamp(4rem,10vw,8rem)}
+.section-alt{background:var(--warm-white)}
+.section-dark{background:var(--ink);color:var(--cream)}
+.section-head{display:flex;align-items:baseline;gap:1rem;margin-bottom:4rem}
+.section-head h2{font-size:clamp(2rem,4vw,2.8rem);font-family:var(--font-d);font-weight:300;line-height:1.1}
+.section-head .ln{flex:1;height:1px;background:var(--line)}
+h1,h2,h3,h4{font-family:var(--font-d);font-weight:300}
+.label{font-size:.7rem;font-weight:500;letter-spacing:.18em;text-transform:uppercase;color:var(--sienna)}
+
+/* ── NAV ── */
+header{position:fixed;top:0;left:0;right:0;height:var(--nh);z-index:9999;background:var(--cream);border-bottom:1px solid transparent;transition:border-color .3s}
+header.scrolled{border-color:var(--line)}
+.nav-inner{height:100%;display:flex;align-items:center;justify-content:space-between;gap:1rem;width:100%}
+.nav-logo{font-family:var(--font-d);font-size:1.4rem;font-weight:400;flex-shrink:0}
+.nav-logo span{color:var(--sienna)}
+.nav-links{display:flex;gap:2rem;align-items:center}
+.nav-links a{font-size:.78rem;font-weight:400;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-soft);position:relative;transition:color .25s}
+.nav-links a::after{content:'';position:absolute;bottom:-3px;left:0;width:0;height:1px;background:var(--sienna);transition:width .35s var(--ease)}
+.nav-links a:hover{color:var(--ink)}
+.nav-links a:hover::after{width:100%}
+.nav-right{display:flex;align-items:center;gap:.8rem;flex-shrink:0}
+.lang-sw{display:flex;gap:.3rem}
+.lang-btn{display:inline-flex;align-items:center;gap:.3rem;padding:.3rem .65rem;border-radius:50px;font-size:.72rem;font-weight:500;text-transform:uppercase;cursor:pointer;border:1px solid var(--line);background:transparent;color:var(--muted);transition:all .25s;font-family:var(--font-b)}
+.lang-btn:hover{border-color:var(--sienna);color:var(--sienna)}
+.lang-btn.active{background:var(--sienna);color:#fff;border-color:var(--sienna)}
+.hamburger{display:none;flex-direction:column;gap:5px;cursor:pointer;padding:4px;background:none;border:none}
+.hamburger span{display:block;width:24px;height:1.5px;background:var(--ink);transition:transform .35s var(--ease),opacity .3s}
+.hamburger.open span:nth-child(1){transform:translateY(6.5px) rotate(45deg)}
+.hamburger.open span:nth-child(2){opacity:0}
+.hamburger.open span:nth-child(3){transform:translateY(-6.5px) rotate(-45deg)}
+.mobile-menu{display:none;position:fixed;inset:0;top:var(--nh);background:var(--cream);z-index:9998;flex-direction:column;align-items:center;justify-content:center;gap:1.8rem}
+.mobile-menu.open{display:flex}
+.mobile-menu a{font-family:var(--font-d);font-size:2rem;color:var(--ink);transition:color .25s}
+.mobile-menu a:hover{color:var(--sienna)}
+.mobile-lang{display:flex;gap:.7rem;margin-top:.5rem}
+
+/* ── HERO ── */
+#hero{min-height:100svh;display:grid;place-items:center;position:relative;overflow:hidden;padding-top:var(--nh)}
+.hero-bg{position:absolute;inset:0;background:radial-gradient(ellipse 80% 60% at 70% 20%,rgba(106,90,224,.08),transparent 60%),radial-gradient(ellipse 60% 80% at 10% 80%,rgba(106,90,224,.05),transparent 60%);pointer-events:none;z-index:0}
+.hero-geo{position:absolute;top:-10%;right:-5%;width:clamp(300px,45vw,700px);aspect-ratio:1;border-radius:50%;border:1px solid rgba(106,90,224,.12);pointer-events:none;z-index:0}
+.hero-geo::before{content:'';position:absolute;inset:12%;border-radius:50%;border:1px solid rgba(106,90,224,.08);pointer-events:none}
+.hero-geo::after{content:'';position:absolute;inset:28%;border-radius:50%;border:1px solid rgba(106,90,224,.06);pointer-events:none}
+.hero-inner{display:grid;grid-template-columns:1fr auto;align-items:center;gap:clamp(2rem,6vw,6rem);width:100%;position:relative;z-index:1}
+.hero-tag{display:inline-flex;align-items:center;gap:.6rem;margin-bottom:1.5rem;opacity:0;transform:translateY(20px);animation:fadeUp .8s var(--ease) .2s forwards}
+.dot{width:6px;height:6px;border-radius:50%;background:var(--sienna)}
+.hero-name{font-size:clamp(3.5rem,7vw,7rem);font-family:var(--font-d);font-weight:300;line-height:1;margin-bottom:.4rem;opacity:0;transform:translateY(30px);animation:fadeUp .9s var(--ease) .4s forwards}
+.hero-title{font-family:var(--font-d);font-style:italic;font-size:clamp(1.2rem,2.5vw,1.8rem);color:var(--sienna);margin-bottom:1.8rem;opacity:0;transform:translateY(20px);animation:fadeUp .9s var(--ease) .55s forwards}
+.hero-desc{max-width:46ch;font-size:1rem;color:var(--muted);margin-bottom:2.5rem;opacity:0;transform:translateY(20px);animation:fadeUp .9s var(--ease) .7s forwards}
+.hero-pills{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:2.8rem;opacity:0;transform:translateY(20px);animation:fadeUp .9s var(--ease) .85s forwards}
+.pill{padding:.3rem .9rem;border:1px solid var(--line);border-radius:50px;font-size:.78rem;color:var(--ink-soft);background:var(--warm-white);transition:border-color .25s,color .25s}
+.pill:hover{border-color:var(--sienna);color:var(--sienna)}
+.hero-actions{display:flex;gap:1rem;flex-wrap:wrap;opacity:0;transform:translateY(20px);animation:fadeUp .9s var(--ease) 1s forwards}
+.btn{display:inline-flex;align-items:center;gap:.5rem;padding:.8rem 1.8rem;font-family:var(--font-b);font-size:.82rem;font-weight:500;letter-spacing:.1em;text-transform:uppercase;border-radius:2px;cursor:pointer;transition:all .3s var(--ease);border:none;text-decoration:none}
+.btn-primary{background:var(--sienna);color:#fff;box-shadow:0 4px 20px rgba(106,90,224,.3)}
+.btn-primary:hover{background:var(--sienna-dk);transform:translateY(-2px)}
+.btn-outline{background:transparent;color:var(--ink);border:1px solid var(--line)}
+.btn-outline:hover{border-color:var(--sienna);color:var(--sienna);transform:translateY(-2px)}
+.hero-portrait{position:relative;width:clamp(200px,22vw,320px);opacity:0;transform:scale(.96);animation:fadeIn 1.2s var(--ease) .6s forwards}
+.hero-portrait-frame{width:100%;aspect-ratio:3/4;border-radius:var(--rl);overflow:hidden;position:relative;background:var(--sand)}
+.hero-portrait-frame iframe{width:100%;height:100%;border:none;display:block}
+.portrait-badge{position:absolute;bottom:-1rem;left:-1rem;background:#fff;border-radius:var(--rl);padding:.8rem 1rem;box-shadow:0 10px 40px rgba(0,0,0,.08);display:flex;align-items:center;gap:.7rem}
+.badge-num{font-family:var(--font-d);font-size:2rem;font-weight:300;color:var(--sienna);line-height:1}
+.badge-text{font-size:.7rem;color:var(--muted);line-height:1.4}
+.hero-scroll{position:absolute;bottom:2rem;left:50%;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;gap:.5rem;opacity:.5;animation:bounce 2s ease-in-out infinite;pointer-events:none;z-index:0}
+.hero-scroll span{font-size:.65rem;letter-spacing:.15em;text-transform:uppercase}
+.scroll-line{width:1px;height:36px;background:linear-gradient(to bottom,transparent,var(--sienna))}
+
+/* ── ABOUT ── */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(2rem,5vw,5rem);align-items:center}
+.about-card{background:var(--sand);border-radius:var(--rl);padding:3rem;position:relative;overflow:hidden}
+.about-card::before{content:'"';position:absolute;top:-2rem;left:1.5rem;font-family:var(--font-d);font-size:12rem;color:rgba(106,90,224,.1);line-height:1;pointer-events:none}
+.about-quote{font-family:var(--font-d);font-style:italic;font-size:1.5rem;line-height:1.5}
+.about-stats{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-top:2rem}
+.stat-item{background:#fff;padding:1.2rem;border-radius:var(--r);text-align:center}
+.stat-num{font-family:var(--font-d);font-size:2.2rem;color:var(--sienna);line-height:1}
+.stat-lbl{font-size:.72rem;color:var(--muted);margin-top:.3rem}
+.about-content h2{font-size:clamp(1.8rem,3vw,2.6rem);margin-bottom:1.5rem}
+.about-content p{color:var(--muted);margin-bottom:1rem}
+.about-features{display:flex;flex-direction:column;gap:.7rem;margin-top:1.8rem}
+.about-feature{display:flex;align-items:center;gap:.8rem;font-size:.9rem}
+.check{width:20px;height:20px;border-radius:50%;background:rgba(106,90,224,.12);display:grid;place-items:center;flex-shrink:0;color:var(--sienna);font-size:.75rem}
+.ai-badge-row{display:flex;flex-wrap:wrap;gap:1rem;margin-top:2rem}
+.ai-badge{display:inline-flex;align-items:center;gap:.6rem;padding:.55rem 1rem;background:linear-gradient(135deg,rgba(106,90,224,.1),rgba(106,90,224,.05));border:1px solid rgba(106,90,224,.25);border-radius:50px;font-size:.78rem;color:var(--ink-soft)}
+.ai-badge-dot{width:7px;height:7px;border-radius:50%;background:linear-gradient(135deg,#6A5AE0,#9D90F2);flex-shrink:0}
+
+/* ── AI ── */
+.ai-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(2rem,5vw,5rem);align-items:center}
+.ai-card{background:var(--ink);border-radius:var(--rl);padding:2.5rem;color:var(--cream);position:relative;overflow:hidden}
+.ai-card::before{content:'';position:absolute;top:-40%;right:-20%;width:60%;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,rgba(106,90,224,.2),transparent 70%);pointer-events:none}
+.ai-card-label{font-size:.65rem;letter-spacing:.2em;text-transform:uppercase;color:var(--sienna);margin-bottom:1.5rem}
+.ai-card-title{font-family:var(--font-d);font-size:1.8rem;margin-bottom:1rem;color:var(--cream)}
+.ai-card-desc{font-size:.88rem;color:rgba(248,245,239,.6);line-height:1.8}
+.ai-tools{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1.5rem}
+.ai-tool{padding:.3rem .8rem;border:1px solid rgba(106,90,224,.35);border-radius:50px;font-size:.72rem;color:rgba(106,90,224,.9)}
+.ai-content h2{font-size:clamp(1.8rem,3vw,2.6rem);margin-bottom:1.5rem}
+.ai-content p{color:var(--muted);margin-bottom:1rem}
+.ai-uses{display:flex;flex-direction:column;gap:.8rem;margin-top:1.5rem}
+.ai-use-item{display:flex;align-items:flex-start;gap:.8rem;padding:1rem;background:#fff;border-radius:var(--r);border:1px solid var(--line)}
+.ai-use-icon{font-size:1.1rem;flex-shrink:0;margin-top:.1rem}
+.ai-use-text strong{display:block;font-size:.88rem;font-weight:500;margin-bottom:.2rem}
+.ai-use-text span{font-size:.8rem;color:var(--muted)}
+
+/* ── TIMELINE ── */
+.timeline{position:relative;display:flex;flex-direction:column}
+.timeline::before{content:'';position:absolute;left:14px;top:14px;bottom:14px;width:1px;background:linear-gradient(to bottom,var(--sienna),var(--line))}
+.timeline-item{display:grid;grid-template-columns:44px 1fr;gap:1.5rem;padding-bottom:2rem}
+.timeline-item:last-child{padding-bottom:0}
+.tl-dot{width:28px;height:28px;border-radius:50%;background:#fff;border:2px solid var(--sienna);display:grid;place-items:center;margin-top:.15rem;flex-shrink:0;position:relative;z-index:1}
+.tl-dot-inner{width:10px;height:10px;border-radius:50%;background:var(--sienna)}
+.tl-accordion{background:#fff;border:1px solid var(--line);border-radius:var(--rl);overflow:hidden;transition:box-shadow .3s}
+.tl-accordion:hover{box-shadow:0 8px 30px rgba(0,0,0,.06)}
+.tl-trigger{width:100%;background:none;border:none;padding:1.4rem 1.6rem;display:flex;justify-content:space-between;align-items:center;cursor:pointer;text-align:left;gap:1rem}
+.tl-trigger-left{display:flex;flex-direction:column;gap:.25rem}
+.tl-role{font-size:1.05rem;font-weight:500;font-family:var(--font-d);color:var(--ink)}
+.tl-company{color:var(--sienna);font-size:.88rem}
+.tl-trigger-right{display:flex;align-items:center;gap:.8rem;flex-shrink:0}
+.tl-date{font-size:.7rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);background:var(--cream);padding:.3rem .8rem;border-radius:50px;white-space:nowrap}
+.tl-chevron{width:20px;height:20px;border-radius:50%;border:1px solid var(--line);display:grid;place-items:center;font-size:.65rem;color:var(--muted);transition:transform .35s var(--ease),background .25s,border-color .25s;flex-shrink:0}
+.tl-accordion.open .tl-chevron{transform:rotate(180deg);background:var(--sienna);border-color:var(--sienna);color:#fff}
+.tl-body{max-height:0;overflow:hidden;transition:max-height .45s var(--ease)}
+.tl-accordion.open .tl-body{max-height:600px}
+.tl-body-inner{padding:0 1.6rem 1.4rem}
+.tl-desc{font-size:.88rem;color:var(--muted);line-height:1.75;margin-bottom:1rem}
+.tl-tasks{display:flex;flex-direction:column;gap:.4rem;margin-bottom:1rem}
+.tl-task{display:flex;align-items:flex-start;gap:.5rem;font-size:.84rem;color:var(--ink-soft)}
+.tl-task::before{content:'–';color:var(--sienna);flex-shrink:0}
+.tl-tags{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:.8rem}
+.tl-tag{padding:.25rem .7rem;background:rgba(106,90,224,.08);color:var(--sienna-dk);border-radius:50px;font-size:.72rem}
+
+/* ── SKILLS ── */
+.skills-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.5rem}
+.skill-cat{background:#fff;border:1px solid var(--line);border-radius:var(--rl);padding:2rem;transition:box-shadow .3s}
+.skill-cat:hover{box-shadow:0 12px 40px rgba(0,0,0,.06)}
+.skill-cat-title{display:flex;align-items:center;gap:.7rem;margin-bottom:1.5rem}
+.skill-cat-icon{width:36px;height:36px;border-radius:var(--r);background:rgba(106,90,224,.1);display:grid;place-items:center;font-size:1rem}
+.skill-cat h3{font-size:1rem;font-weight:500}
+.skill-list{display:flex;flex-direction:column;gap:1rem}
+.skill-info{display:flex;justify-content:space-between;margin-bottom:.4rem;font-size:.82rem}
+.skill-name{font-weight:400;color:var(--ink-soft)}
+.skill-pct{color:var(--sienna);font-size:.75rem}
+.skill-bar{height:3px;background:var(--line);border-radius:3px;overflow:hidden}
+.skill-fill{height:100%;background:linear-gradient(to right,var(--sienna),var(--sienna-lt));border-radius:3px;width:0;transition:width 1.2s var(--ease)}
+
+/* ── SERVICES ── */
+.services-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.5rem}
+.service-card{padding:2.2rem;border:1px solid rgba(255,255,255,.08);border-radius:var(--rl);background:rgba(255,255,255,.04);position:relative;overflow:hidden;transition:background .35s,transform .35s var(--ease)}
+.service-card::before{content:'';position:absolute;bottom:0;left:0;width:100%;height:2px;background:linear-gradient(to right,var(--sienna),transparent);transform:scaleX(0);transform-origin:left;transition:transform .4s var(--ease);pointer-events:none}
+.service-card:hover{background:rgba(255,255,255,.07);transform:translateY(-4px)}
+.service-card:hover::before{transform:scaleX(1)}
+.service-icon{width:48px;height:48px;border-radius:var(--r);background:rgba(106,90,224,.15);display:grid;place-items:center;font-size:1.4rem;margin-bottom:1.5rem}
+.service-card h3{font-family:var(--font-d);font-size:1.2rem;color:var(--cream);margin-bottom:.7rem}
+.service-card p{font-size:.88rem;color:rgba(248,245,239,.5);line-height:1.7}
+
+/* ── PROJECTS ── */
+.projects-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:2rem}
+.project-card{background:#fff;border-radius:var(--rl);overflow:hidden;border:1px solid var(--line);transition:box-shadow .35s var(--ease),transform .35s var(--ease)}
+.project-card:hover{box-shadow:0 20px 60px rgba(0,0,0,.1);transform:translateY(-6px)}
+.project-thumb{aspect-ratio:16/9;position:relative;overflow:hidden}
+.project-thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s var(--ease)}
+.project-card:hover .project-thumb img{transform:scale(1.06)}
+.project-thumb-bg{width:100%;height:100%;display:flex;align-items:center;justify-content:center;font-size:4rem;color:rgba(106,90,224,.25)}
+.project-overlay{position:absolute;inset:0;background:rgba(26,22,20,.7);display:flex;align-items:center;justify-content:center;gap:.8rem;opacity:0;transition:opacity .3s;flex-wrap:wrap;padding:1rem;pointer-events:none}
+.project-card:hover .project-overlay{opacity:1;pointer-events:auto}
+.overlay-btn{padding:.55rem 1.2rem;border-radius:2px;font-size:.72rem;font-weight:500;letter-spacing:.1em;text-transform:uppercase;cursor:pointer;transition:all .25s;display:inline-flex;align-items:center;gap:.35rem;text-decoration:none}
+.overlay-btn-solid{background:var(--sienna);color:#fff}
+.overlay-btn-ghost{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.4)}
+.overlay-btn:hover{opacity:.85;transform:scale(.97)}
+.project-body{padding:1.5rem}
+.project-type{font-size:.68rem;color:var(--sienna);letter-spacing:.12em;text-transform:uppercase;margin-bottom:.5rem}
+.project-title{font-size:1.1rem;font-weight:500;margin-bottom:.6rem}
+.project-desc{font-size:.85rem;color:var(--muted);margin-bottom:1rem;line-height:1.6}
+.project-tech{display:flex;flex-wrap:wrap;gap:.4rem}
+.tech-tag{padding:.2rem .65rem;background:var(--cream);border-radius:50px;font-size:.7rem;color:var(--muted)}
+
+/* ── CERTS ── */
+.certs-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.5rem}
+.cert-card{display:flex;align-items:flex-start;gap:1rem;background:#fff;border:1px solid var(--line);border-radius:var(--rl);padding:1.5rem;transition:box-shadow .3s,transform .3s}
+.cert-card:hover{box-shadow:0 12px 40px rgba(0,0,0,.07);transform:translateY(-3px)}
+.cert-icon{width:44px;height:44px;border-radius:var(--r);background:rgba(106,90,224,.1);display:grid;place-items:center;font-size:1.2rem;flex-shrink:0}
+.cert-issuer{font-size:.7rem;color:var(--sienna);letter-spacing:.1em;text-transform:uppercase;margin-bottom:.35rem}
+.cert-name{font-weight:500;font-size:.95rem;line-height:1.4}
+
+/* ── CONTACT ── */
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(2rem,6vw,6rem);align-items:start}
+.contact-left h2{font-size:clamp(2rem,4vw,3.2rem);margin-bottom:1rem}
+.contact-left p{color:var(--muted);max-width:38ch;margin-bottom:2.5rem}
+.contact-links{display:flex;flex-direction:column;gap:1rem}
+.contact-link{display:flex;align-items:center;gap:1rem;padding:1rem 1.2rem;background:var(--sand);border-radius:var(--r);transition:background .25s,transform .25s;text-decoration:none}
+.contact-link:hover{background:#e8e0d2;transform:translateX(4px)}
+.contact-link-icon{width:36px;height:36px;border-radius:50%;background:var(--sienna);display:grid;place-items:center;color:#fff;font-size:.9rem;flex-shrink:0}
+.contact-link-label{font-size:.68rem;color:var(--muted);letter-spacing:.1em;text-transform:uppercase}
+.contact-link-val{font-size:.9rem;color:var(--ink)}
+.avail-card{background:#fff;border:1px solid var(--line);border-radius:var(--rl);padding:2rem;display:flex;flex-direction:column;gap:1.5rem}
+.avail-header{display:flex;align-items:center;gap:.8rem}
+.avail-dot{width:10px;height:10px;border-radius:50%;background:#3DAF70;box-shadow:0 0 0 3px rgba(61,175,112,.2);flex-shrink:0}
+.avail-title{font-family:var(--font-d);font-size:1.4rem}
+.avail-desc{font-size:.88rem;color:var(--muted);line-height:1.7}
+.avail-items{display:flex;flex-direction:column;gap:.6rem}
+.avail-item{display:flex;align-items:center;gap:.7rem;font-size:.85rem}
+.avail-check{color:var(--sienna)}
+.avail-actions{display:flex;gap:.8rem;flex-wrap:wrap}
+
+/* ── FOOTER ── */
+footer{background:var(--ink);color:var(--cream)}
+.footer-top{padding:clamp(3rem,7vw,6rem) 0 2rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:3rem}
+.footer-logo-lg{font-family:var(--font-d);font-size:2rem;font-weight:300;margin-bottom:1rem}
+.footer-logo-lg span{color:var(--sienna)}
+.footer-tagline{font-size:.85rem;color:rgba(248,245,239,.5);line-height:1.7;max-width:28ch;margin-bottom:1.5rem}
+.footer-socials{display:flex;gap:.7rem}
+.f-social{width:36px;height:36px;border-radius:50%;border:1px solid rgba(248,245,239,.12);display:grid;place-items:center;font-size:.75rem;font-weight:500;transition:border-color .25s,background .25s,color .25s;text-decoration:none;color:var(--cream)}
+.f-social:hover{border-color:var(--sienna);background:rgba(106,90,224,.15)}
+.footer-col h4{font-size:.7rem;font-weight:500;letter-spacing:.18em;text-transform:uppercase;color:var(--sienna);margin-bottom:1.2rem}
+.footer-col ul{display:flex;flex-direction:column;gap:.6rem}
+.footer-col ul li a{font-size:.85rem;color:rgba(248,245,239,.5);transition:color .25s}
+.footer-col ul li a:hover{color:var(--cream)}
+.f-contact-item{display:flex;align-items:flex-start;gap:.6rem;font-size:.82rem;color:rgba(248,245,239,.5);margin-bottom:.7rem;line-height:1.5}
+.f-contact-item span:first-child{color:var(--sienna);flex-shrink:0}
+.footer-bottom{border-top:1px solid rgba(248,245,239,.08);padding:1.5rem 0}
+.footer-bottom-inner{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:1rem}
+.footer-copy{font-size:.75rem;color:rgba(248,245,239,.3)}
+.footer-credits{font-size:.75rem;color:rgba(248,245,239,.3)}
+.footer-credits span{color:var(--sienna)}
+.footer-legal a{font-size:.75rem;color:rgba(248,245,239,.3);transition:color .25s}
+.footer-legal a:hover{color:rgba(248,245,239,.6)}
+
+/* ── ANIMATIONS ── */
+@keyframes fadeUp{to{opacity:1;transform:translateY(0)}}
+@keyframes fadeIn{to{opacity:1;transform:scale(1)}}
+@keyframes bounce{0%,100%{transform:translateX(-50%) translateY(0)}50%{transform:translateX(-50%) translateY(6px)}}
+.reveal{opacity:0;transform:translateY(28px);transition:opacity .7s var(--ease),transform .7s var(--ease)}
+.reveal.visible{opacity:1;transform:translateY(0)}
+.reveal-delay-1{transition-delay:.1s}
+.reveal-delay-2{transition-delay:.2s}
+.reveal-delay-3{transition-delay:.3s}
+
+/* ── RESPONSIVE ── */
+@media(max-width:1024px){.footer-grid{grid-template-columns:1fr 1fr;gap:2rem}}
+@media(max-width:900px){
+  .hero-inner,.about-grid,.ai-grid,.contact-grid{grid-template-columns:1fr}
+  .hero-portrait{width:min(260px,60vw);margin:0 auto}
+}
+@media(max-width:640px){
+  .nav-links{display:none}
+  .hamburger{display:flex}
+  .hero-name{font-size:clamp(2.8rem,14vw,5rem)}
+  .footer-grid{grid-template-columns:1fr}
+}
+.skip-link{position:absolute;top:-100px;left:1rem;background:var(--sienna);color:#fff;padding:.6rem 1.2rem;border-radius:var(--r);font-size:.85rem;font-weight:500;z-index:99999;transition:top .2s}
+.skip-link:focus{top:1rem}
+
+    /* ── WORDPRESS SITES (accueil) : 1 ligne, 3 colonnes, images 3:2 ── */
+    .wp-intro{margin-bottom:3rem}
+    .wp-intro .section-head{margin-bottom:1.2rem}
+    .wp-lead{color:var(--muted);max-width:62ch}
+    .wp-row{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(1rem,2.5vw,2rem)}
+    .wp-item{display:block}
+    .wp-item-thumb{aspect-ratio:3/2;border-radius:var(--rl);overflow:hidden;background:var(--sand);border:1px solid var(--line);box-shadow:0 8px 30px rgba(0,0,0,.06);transition:box-shadow .35s var(--ease),transform .35s var(--ease)}
+    .wp-item-thumb img{width:100%;height:100%;object-fit:cover;transition:transform .6s var(--ease)}
+    .wp-item:hover .wp-item-thumb,.wp-item:focus-visible .wp-item-thumb{box-shadow:0 20px 50px rgba(0,0,0,.12);transform:translateY(-6px)}
+    .wp-item:hover .wp-item-thumb img{transform:scale(1.04)}
+    .wp-item-title{margin-top:1rem;font-size:1.15rem;font-weight:400;line-height:1.3;transition:color .25s}
+    .wp-item:hover .wp-item-title,.wp-item:focus-visible .wp-item-title{color:var(--sienna)}
+    .wp-cta{text-align:center;margin-top:3rem}
+    @media(max-width:640px){.wp-row{grid-template-columns:1fr}}
+
+/* ═══ THÈME PASTEL ═══ */
+:root{--p-lav:#E9E3FC;--p-peach:#FFE6D8;--p-mint:#D6F3E6;--p-sky:#DBEBFC;--p-butter:#FFF2CC;--p-rose:#FCDFEA;--r:10px;--rl:20px;--dir:1;--sh:0 12px 32px rgba(106,90,224,.12)}
+[dir=rtl]{--dir:-1}
+html{scroll-padding-top:96px}
+:focus-visible{outline:3px solid var(--sienna-lt);outline-offset:3px;border-radius:6px}
+html[dir=rtl] body,html[dir=rtl] button{font-family:'Cairo',var(--font-b)}
+html[dir=rtl] h1,html[dir=rtl] h2,html[dir=rtl] h3,html[dir=rtl] h4,html[dir=rtl] .hero-title,html[dir=rtl] .about-quote,html[dir=rtl] .tl-role,html[dir=rtl] .nav-logo,html[dir=rtl] .footer-logo-lg,html[dir=rtl] .ft-mark{font-family:'Cairo',var(--font-d)}
+html[dir=rtl] em,html[dir=rtl] .hero-title{font-style:normal}
+html[dir=rtl] em{color:var(--sienna)}
+.label{text-transform:none;letter-spacing:.02em;font-size:.84rem;font-weight:600}
+.btn{border-radius:14px;text-transform:none;letter-spacing:0;font-size:.92rem;font-weight:600;padding:.85rem 1.5rem}
+.btn-primary{box-shadow:0 8px 22px rgba(106,90,224,.28)}
+.btn-outline{background:#fff;color:var(--ink)}
+.pill{border-radius:999px;background:#fff}
+/* header flottant */
+header{top:12px;left:50%;right:auto;transform:translateX(-50%);width:min(1120px,calc(100% - 24px));height:64px;border-radius:20px;background:rgba(255,255,255,.88);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border:1px solid var(--line);box-shadow:var(--sh)}
+header .container{padding-inline:1.1rem;width:100%}
+.nav-logo{font-size:1.4rem}
+.nav-links{gap:.15rem;counter-reset:n}
+.nav-links a{counter-increment:n;display:inline-flex;align-items:baseline;gap:.35rem;padding:.45rem .7rem;border-radius:12px;font-size:.85rem;font-weight:500;text-transform:none;letter-spacing:0;color:var(--ink-soft);transition:background .2s,color .2s}
+.nav-links a::before{content:counter(n,decimal-leading-zero);font-size:.66rem;font-weight:700;color:var(--sienna)}
+.nav-links a::after{display:none}
+.nav-links a:hover::before,.nav-links a.active::before{color:var(--sienna-dk)}
+.nav-links a:hover,.nav-links a.active{background:var(--p-lav);color:var(--ink)}
+.lang-sw{gap:.35rem}
+.lang-btn{width:34px;height:34px;padding:0;border-radius:50%;border:2px solid transparent;background:#fff;display:grid;place-items:center;cursor:pointer;transition:transform .2s,border-color .2s}
+.lang-btn:hover{transform:translateY(-2px);border-color:var(--p-lav)}
+.lang-btn.active{border-color:var(--sienna);background:#fff}
+.flag{width:24px;height:24px;border-radius:50%;display:block}
+.mobile-lang{gap:.9rem}.mobile-lang .lang-btn{width:48px;height:48px}.mobile-lang .flag{width:32px;height:32px}
+.mobile-menu a{font-size:1.7rem}
+@media(max-width:1040px){.nav-links{display:none}.hamburger{display:flex}}
+/* hero */
+.hero-bg{background:radial-gradient(ellipse 60% 55% at 78% 18%,#E9E3FC,transparent 65%),radial-gradient(ellipse 55% 60% at 8% 85%,#FFE6D8,transparent 65%),radial-gradient(ellipse 45% 45% at 62% 92%,#D6F3E6,transparent 70%)}
+.hero-name{font-weight:400}
+.hero-portrait{width:clamp(210px,21vw,290px)}
+.hero-portrait-frame{aspect-ratio:9/16;border-radius:28px;border:6px solid #fff;background:var(--p-lav);box-shadow:0 24px 60px rgba(106,90,224,.2)}
+.portrait-badge{border-radius:18px;box-shadow:var(--sh)}
+.hero-scroll{animation:none;opacity:.5}
+/* sections */
+.about-card{background:linear-gradient(145deg,var(--p-lav),var(--p-peach));border-radius:28px}
+.about-card::before{color:rgba(255,255,255,.65)}
+.stat-item{background:rgba(255,255,255,.85);border-radius:16px}
+.check{background:var(--p-mint);color:#1F7A55}
+.ai-card{background:linear-gradient(145deg,var(--p-mint),var(--p-sky));color:var(--ink);border-radius:28px}
+.ai-card::before{background:radial-gradient(circle,rgba(255,255,255,.7),transparent 70%)}
+.ai-card-label{color:var(--sienna-dk)}.ai-card-title{color:var(--ink)}.ai-card-desc{color:var(--ink-soft)}
+.ai-tool{border-color:rgba(106,90,224,.25);background:rgba(255,255,255,.75);color:var(--sienna-dk)}
+.ai-use-item,.tl-accordion,.skill-cat,.cert-card{border-radius:var(--rl)}
+.tl-accordion:hover{box-shadow:var(--sh)}
+.tl-trigger{text-align:start}
+.skill-cat-icon{border-radius:12px}
+.skill-cat:nth-child(1) .skill-cat-icon{background:var(--p-lav)}.skill-cat:nth-child(2) .skill-cat-icon{background:var(--p-peach)}
+.skill-cat:nth-child(3) .skill-cat-icon{background:var(--p-mint)}.skill-cat:nth-child(4) .skill-cat-icon{background:var(--p-butter)}
+.section-dark{background:var(--p-sky);color:var(--ink)}
+.section-dark .ln{background:rgba(43,40,66,.14)}
+.service-card{background:#fff;border:1px solid var(--line);border-radius:var(--rl)}
+.service-card:hover{background:#fff;box-shadow:var(--sh)}
+.service-card h3{color:var(--ink)}.service-card p{color:var(--muted)}
+.service-icon{border-radius:14px}
+.service-card:nth-child(6n+1) .service-icon{background:var(--p-lav)}.service-card:nth-child(6n+2) .service-icon{background:var(--p-peach)}
+.service-card:nth-child(6n+3) .service-icon{background:var(--p-mint)}.service-card:nth-child(6n+4) .service-icon{background:var(--p-butter)}
+.service-card:nth-child(6n+5) .service-icon{background:var(--p-rose)}.service-card:nth-child(6n+6) .service-icon{background:var(--p-sky)}
+/* projets : 3 colonnes */
+.projects-grid{grid-template-columns:repeat(3,1fr);gap:1.6rem}
+.project-card{border-radius:var(--rl)}
+.project-thumb{aspect-ratio:3/2}
+.project-overlay{background:rgba(43,40,66,.62)}
+.project-card:focus-within .project-overlay{opacity:1;pointer-events:auto}
+.overlay-btn{border-radius:10px}
+.gh-note{color:rgba(255,255,255,.9);font-size:.8rem}
+.project-body{padding:1.25rem 1.3rem 1.4rem}
+.project-type{text-transform:none;letter-spacing:.02em;font-size:.78rem;font-weight:600}
+.tech-tag{background:var(--p-lav);color:var(--sienna-dk)}
+@media(hover:none){.project-overlay{opacity:1;pointer-events:auto;align-items:flex-end;background:linear-gradient(to top,rgba(43,40,66,.78),transparent 60%)}}
+@media(max-width:980px){.projects-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:620px){.projects-grid{grid-template-columns:1fr}}
+/* contact */
+.contact-link{background:var(--p-lav);border-radius:14px}
+.contact-link:hover{background:#DDD4FA;transform:translateX(calc(4px * var(--dir)))}
+.contact-link-val{unicode-bidi:isolate;overflow-wrap:anywhere}
+.avail-card{border-radius:24px;box-shadow:var(--sh)}
+/* footer */
+footer{background:var(--p-lav);color:var(--ink);border-radius:36px 36px 0 0;overflow:hidden}
+.ft-cta{text-align:center;padding:clamp(3rem,7vw,5rem) 0 2.5rem}
+.ft-cta h2{font-size:clamp(2rem,4.5vw,3.4rem);line-height:1.1;margin-bottom:1.5rem}
+.ft-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:2.5rem;padding-bottom:2rem}
+.footer-logo-lg{font-size:2rem;margin-bottom:.8rem}
+.footer-tagline{color:var(--ink-soft);max-width:30ch}
+.ft-col h4{font-family:var(--font-b);font-size:.92rem;font-weight:700;color:var(--ink);margin-bottom:1rem}
+.ft-col ul{display:flex;flex-direction:column;gap:.55rem}
+.ft-col a{font-size:.9rem;color:var(--ink-soft);transition:color .2s}.ft-col a:hover{color:var(--sienna-dk)}
+.ft-item{display:flex;gap:.6rem;font-size:.88rem;color:var(--ink-soft);margin-bottom:.7rem;overflow-wrap:anywhere}
+.ft-item span+span{unicode-bidi:isolate}
+.ft-social{display:flex;gap:.6rem;margin-top:1.2rem}
+.ft-col .ft-social a{width:40px;height:40px;border-radius:50%;background:#fff;display:grid;place-items:center;font-size:.8rem;font-weight:700;color:var(--sienna-dk);box-shadow:0 4px 14px rgba(106,90,224,.12);transition:transform .2s}
+.ft-social a:hover{transform:translateY(-3px)}
+.ft-mark{font-family:var(--font-d);font-size:clamp(4.5rem,17vw,12rem);line-height:.85;text-align:center;color:rgba(106,90,224,.12);user-select:none;white-space:nowrap;overflow:hidden;margin-top:1rem}
+.ft-bottom{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:1rem;padding:1.4rem 0 1.8rem;border-top:1px solid rgba(106,90,224,.18);font-size:.82rem;color:var(--ink-soft)}
+.ft-top{padding:.5rem 1rem;border-radius:12px;background:#fff;color:var(--sienna-dk);font-weight:600}
+@media(max-width:900px){.ft-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.ft-grid{grid-template-columns:1fr}}
+/* arabe : sens de lecture inversé */
+[dir=rtl] .portrait-badge{left:auto;right:-1rem}
+[dir=rtl] .hero-geo{right:auto;left:-5%}
+[dir=rtl] .about-card::before{left:auto;right:1.5rem}
+[dir=rtl] .timeline::before{left:auto;right:14px}
+/* animations douces */
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
+
+/* ═══ PAGE WORDPRESS ═══ */
+.wsp-hero{padding:calc(var(--nh) + 3.5rem) 0 4rem;background:linear-gradient(135deg,#E9E3FC 0%,#FFE6D8 55%,#D6F3E6 100%);border-radius:0 0 40px 40px}
+.wsp-hero .label{display:block;margin-bottom:1rem}
+.wsp-hero h1{font-size:clamp(2.6rem,6vw,5rem);line-height:1.05;margin-bottom:1.2rem}
+.wsp-hero h1 em{color:var(--sienna)}
+.wsp-desc{max-width:56ch;color:var(--ink-soft);font-size:1.05rem;margin-bottom:2.2rem}
+.wsp-stats{display:flex;gap:1rem;flex-wrap:wrap}
+.wsp-stat{background:rgba(255,255,255,.78);border-radius:18px;padding:1rem 1.4rem;min-width:150px}
+.wsp-stat b{display:block;font-family:var(--font-d);font-size:2.2rem;font-weight:400;color:var(--sienna-dk);line-height:1}
+.wsp-stat span{font-size:.84rem;color:var(--ink-soft)}
+.wsp-strip{padding:1.6rem 0 .4rem}
+.wsp-strip .container{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center}
+.wsp-strip-label{font-size:.84rem;font-weight:600;color:var(--muted);margin-inline-end:.5rem}
+.ws-badge{padding:.35rem .9rem;border-radius:999px;font-size:.78rem;background:#fff;border:1px solid var(--line);color:var(--ink-soft)}
+.ws-list{padding:clamp(3rem,7vw,5rem) 0 clamp(2rem,5vw,3rem)}
+.ws-block{display:grid;grid-template-columns:1fr 1fr;gap:clamp(2rem,6vw,5rem);align-items:center;padding-bottom:clamp(3rem,7vw,5rem);margin-bottom:clamp(3rem,7vw,5rem);border-bottom:1px solid var(--line)}
+.ws-block:last-child{border-bottom:0;margin-bottom:0;padding-bottom:0}
+.ws-block:nth-of-type(even) .ws-visual{order:2}
+.ws-visual{position:relative}
+.ws-num{position:absolute;top:-1.8rem;inset-inline-start:-.4rem;font-family:var(--font-d);font-size:5rem;line-height:1;color:rgba(106,90,224,.14);pointer-events:none;user-select:none;z-index:0}
+.ws-img{position:relative;z-index:1;border-radius:24px;overflow:hidden;background:var(--p-lav);box-shadow:0 22px 50px rgba(106,90,224,.18)}
+.ws-img img{width:100%;height:auto;display:block;transition:transform .6s var(--ease)}
+.ws-img:hover img{transform:scale(1.03)}
+.ws-badge-on{position:absolute;top:1rem;inset-inline-end:1rem;background:rgba(255,255,255,.9);color:var(--ink);font-size:.74rem;font-weight:600;padding:.35rem .8rem;border-radius:999px}
+.ws-kicker{font-size:.84rem;font-weight:600;color:var(--sienna);margin-bottom:.6rem}
+.ws-title{font-size:clamp(1.9rem,3.2vw,2.8rem);line-height:1.1;margin-bottom:.4rem}
+.ws-sub{font-family:var(--font-d);font-style:italic;font-size:1.1rem;color:var(--sienna-dk);margin-bottom:1.2rem}
+html[dir=rtl] .ws-sub{font-style:normal}
+.ws-desc{color:var(--muted);line-height:1.8;margin-bottom:1.5rem}
+.ws-tags{display:flex;flex-wrap:wrap;gap:.4rem;margin-bottom:1.8rem}
+.ws-tag{padding:.28rem .75rem;border-radius:999px;font-size:.74rem;background:var(--p-lav);color:var(--sienna-dk)}
+.ws-link{display:inline-flex;align-items:center;gap:.6rem;font-weight:600;font-size:.92rem;color:var(--sienna-dk);padding:.7rem 1.2rem;border-radius:14px;background:var(--p-lav);transition:gap .2s,background .2s}
+.ws-link:hover{gap:1rem;background:#DDD4FA}
+[dir=rtl] .ws-link svg{transform:scaleX(-1)}
+.wsp-cta{text-align:center;background:linear-gradient(135deg,var(--p-lav),var(--p-peach));border-radius:32px;padding:clamp(2.5rem,6vw,4.5rem) 1.5rem}
+.wsp-cta h2{font-size:clamp(2rem,4vw,3.2rem);line-height:1.1;margin-bottom:1rem}
+.wsp-cta p{color:var(--ink-soft);max-width:48ch;margin:0 auto 2rem}
+.wsp-btns{display:flex;gap:1rem;justify-content:center;flex-wrap:wrap}
+@media(max-width:860px){.ws-block{grid-template-columns:1fr}.ws-block:nth-of-type(even) .ws-visual{order:0}.ws-num{font-size:3rem;top:-1.2rem}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><symbol id="f-gb" viewBox="0 0 60 30" preserveAspectRatio="xMidYMid slice"><clipPath id="gb-s"><path d="M0,0 v30 h60 v-30 z"/></clipPath><clipPath id="gb-t"><path d="M30,15 h30 v15 z v15 h-30 z h-30 v-15 z v-15 h30 z"/></clipPath><g clip-path="url(#gb-s)"><path d="M0,0 v30 h60 v-30 z" fill="#012169"/><path d="M0,0 L60,30 M60,0 L0,30" stroke="#fff" stroke-width="6"/><path d="M0,0 L60,30 M60,0 L0,30" clip-path="url(#gb-t)" stroke="#C8102E" stroke-width="4"/><path d="M30,0 v30 M0,15 h60" stroke="#fff" stroke-width="10"/><path d="M30,0 v30 M0,15 h60" stroke="#C8102E" stroke-width="6"/></g></symbol><symbol id="f-fr" viewBox="0 0 3 2" preserveAspectRatio="xMidYMid slice"><path fill="#ED2939" d="M0 0h3v2H0z"/><path fill="#fff" d="M0 0h2v2H0z"/><path fill="#002395" d="M0 0h1v2H0z"/></symbol><symbol id="f-tn" viewBox="0 0 3 2" preserveAspectRatio="xMidYMid slice"><path fill="#E70013" d="M0 0h3v2H0z"/><circle cx="1.5" cy="1" r=".5" fill="#fff"/><circle cx="1.47" cy="1" r=".36" fill="#E70013"/><circle cx="1.55" cy="1" r=".29" fill="#fff"/><polygon fill="#E70013" points="1.550,0.830 1.590,0.945 1.712,0.947 1.615,1.021 1.650,1.138 1.550,1.068 1.450,1.138 1.485,1.021 1.388,0.947 1.510,0.945"/></symbol></svg>
+<a href="#main-content" class="skip-link">Skip to main content</a>
+<header id="site-header" aria-label="Main navigation">
+  <div class="container nav-inner">
+    <a href="index.html" class="nav-logo">Yosra<span>.</span></a>
+    <ul class="nav-links" role="list"><li><a href="index.html#about" data-i18n="nav.about">About</a></li><li><a href="index.html#experience" data-i18n="nav.exp">Experience</a></li><li><a href="index.html#skills" data-i18n="nav.skills">Skills</a></li><li><a href="index.html#projects" data-i18n="nav.projects">Projects</a></li><li><a href="index.html#services" data-i18n="nav.services">Services</a></li><li><a href="wordpress.html" class="active" aria-current="page" data-i18n="nav.wp">WordPress</a></li><li><a href="index.html#contact" data-i18n="nav.contact">Contact</a></li></ul>
+    <div class="nav-right">
+      <div class="lang-sw" role="group" aria-label="Language"><button class="lang-btn" data-lang="en" aria-pressed="false" aria-label="English" title="English"><svg class="flag" viewBox="0 0 24 24" aria-hidden="true"><use href="#f-gb" width="24" height="24"/></svg></button><button class="lang-btn" data-lang="fr" aria-pressed="false" aria-label="Français" title="Français"><svg class="flag" viewBox="0 0 24 24" aria-hidden="true"><use href="#f-fr" width="24" height="24"/></svg></button><button class="lang-btn" data-lang="ar" aria-pressed="false" aria-label="العربية" title="العربية"><svg class="flag" viewBox="0 0 24 24" aria-hidden="true"><use href="#f-tn" width="24" height="24"/></svg></button></div>
+      <button class="hamburger" id="hamburger" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<!-- MOBILE MENU -->
+<div class="mobile-menu" id="mobileMenu" aria-hidden="true"><a href="index.html#about" class="mobile-link" data-i18n="nav.about">About</a><a href="index.html#experience" class="mobile-link" data-i18n="nav.exp">Experience</a><a href="index.html#skills" class="mobile-link" data-i18n="nav.skills">Skills</a><a href="index.html#projects" class="mobile-link" data-i18n="nav.projects">Projects</a><a href="index.html#services" class="mobile-link" data-i18n="nav.services">Services</a><a href="wordpress.html" class="mobile-link" data-i18n="nav.wp">WordPress</a><a href="index.html#contact" class="mobile-link" data-i18n="nav.contact">Contact</a><div class="mobile-lang"><button class="lang-btn" data-lang="en" aria-pressed="false" aria-label="English" title="English"><svg class="flag" viewBox="0 0 24 24" aria-hidden="true"><use href="#f-gb" width="24" height="24"/></svg></button><button class="lang-btn" data-lang="fr" aria-pressed="false" aria-label="Français" title="Français"><svg class="flag" viewBox="0 0 24 24" aria-hidden="true"><use href="#f-fr" width="24" height="24"/></svg></button><button class="lang-btn" data-lang="ar" aria-pressed="false" aria-label="العربية" title="العربية"><svg class="flag" viewBox="0 0 24 24" aria-hidden="true"><use href="#f-tn" width="24" height="24"/></svg></button></div></div>
+
+<main id="main-content">
+<section class="wsp-hero" aria-labelledby="wsp-h1"><div class="container">
+  <span class="label" data-i18n="wpp.label">WordPress · Intégration web</span>
+  <h1 id="wsp-h1"><span data-i18n="wpp.h1a">Sites WordPress</span><br><em data-i18n="wpp.h1b">livrés pour des clients</em></h1>
+  <p class="wsp-desc" data-i18n="wpp.desc"></p>
+  <div class="wsp-stats"><div class="wsp-stat"><b>5</b><span data-i18n="wpp.s1">Projets présentés</span></div><div class="wsp-stat"><b>5</b><span data-i18n="wpp.s2">Ans d'expérience</span></div><div class="wsp-stat"><b>3</b><span data-i18n="wpp.s3">Langues de travail</span></div></div>
+</div></section>
+<div class="wsp-strip"><div class="container"><span class="wsp-strip-label" data-i18n="wpp.stack">Technologies</span><span class="ws-badge">WordPress</span><span class="ws-badge">Astra</span><span class="ws-badge">Spectra</span><span class="ws-badge">CSS3 / SCSS</span><span class="ws-badge">JavaScript</span><span class="ws-badge">PHP</span><span class="ws-badge">Responsive Design</span><span class="ws-badge">SEO</span></div></div>
+<section class="ws-list" aria-label="WordPress"><div class="container">
+<article class="ws-block reveal"><div class="ws-visual"><span class="ws-num" aria-hidden="true">01</span><div class="ws-img"><img src="img/wp-fruit-de-la-passion.jpg" alt="Fruit de la Passion – site vitrine d'un atelier de couture" width="840" height="560" loading="lazy"><span class="ws-badge-on" data-i18n="wpp.badge">Site vitrine</span></div></div><div class="ws-body reveal reveal-delay-1"><p class="ws-kicker"><span data-i18n="wpp.proj">Projet</span> 01 · <span data-i18n="wpp.k1"></span></p><h2 class="ws-title">Fruit de la Passion</h2><p class="ws-sub" data-i18n="wpp.sub1"></p><p class="ws-desc" data-i18n="wpp.d1"></p><ul class="ws-tags"><li class="ws-tag">WordPress</li><li class="ws-tag">Astra</li><li class="ws-tag">CSS3</li><li class="ws-tag">JavaScript</li><li class="ws-tag">Responsive Design</li><li class="ws-tag">Figma to WP</li></ul><a href="https://www.couturiere-fruitdelapassion-37.fr/" target="_blank" rel="noopener" class="ws-link"><span data-i18n="wpp.visit">Voir le site en ligne</span><svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M1 7h12M7 1l6 6-6 6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div></article>
+<article class="ws-block reveal"><div class="ws-visual"><span class="ws-num" aria-hidden="true">02</span><div class="ws-img"><img src="img/wp-au-petit-caveau.jpg" alt="Au Petit Caveau – site vitrine d'une cave à vins, bières et spiritueux" width="840" height="560" loading="lazy"><span class="ws-badge-on" data-i18n="wpp.badge">Site vitrine</span></div></div><div class="ws-body reveal reveal-delay-1"><p class="ws-kicker"><span data-i18n="wpp.proj">Projet</span> 02 · <span data-i18n="wpp.k2"></span></p><h2 class="ws-title">Au Petit Caveau</h2><p class="ws-sub" data-i18n="wpp.sub2"></p><p class="ws-desc" data-i18n="wpp.d2"></p><ul class="ws-tags"><li class="ws-tag">WordPress</li><li class="ws-tag">Astra</li><li class="ws-tag">Spectra</li><li class="ws-tag">CSS3</li><li class="ws-tag">JavaScript</li><li class="ws-tag">Responsive Design</li></ul><a href="https://au-petit-caveau.fr" target="_blank" rel="noopener" class="ws-link"><span data-i18n="wpp.visit">Voir le site en ligne</span><svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M1 7h12M7 1l6 6-6 6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div></article>
+<article class="ws-block reveal"><div class="ws-visual"><span class="ws-num" aria-hidden="true">03</span><div class="ws-img"><img src="img/wp-nathalie-marques.jpg" alt="Nathalie Marques Avocat – site vitrine d'un cabinet d'avocat à Montauban" width="840" height="560" loading="lazy"><span class="ws-badge-on" data-i18n="wpp.badge">Site vitrine</span></div></div><div class="ws-body reveal reveal-delay-1"><p class="ws-kicker"><span data-i18n="wpp.proj">Projet</span> 03 · <span data-i18n="wpp.k3"></span></p><h2 class="ws-title">Nathalie Marques Avocat</h2><p class="ws-sub" data-i18n="wpp.sub3"></p><p class="ws-desc" data-i18n="wpp.d3"></p><ul class="ws-tags"><li class="ws-tag">WordPress</li><li class="ws-tag">HTML5</li><li class="ws-tag">CSS3</li><li class="ws-tag">JavaScript</li><li class="ws-tag">Responsive Design</li><li class="ws-tag">SEO</li></ul><a href="https://dev.marques-avocat.ovh/" target="_blank" rel="noopener" class="ws-link"><span data-i18n="wpp.visit">Voir le site en ligne</span><svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M1 7h12M7 1l6 6-6 6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div></article>
+<article class="ws-block reveal"><div class="ws-visual"><span class="ws-num" aria-hidden="true">04</span><div class="ws-img"><img src="img/wp-stop-esod.jpg" alt="STOP ESOD – site vitrine de régulation des nuisibles" width="960" height="540" loading="lazy"><span class="ws-badge-on" data-i18n="wpp.badge">Site vitrine</span></div></div><div class="ws-body reveal reveal-delay-1"><p class="ws-kicker"><span data-i18n="wpp.proj">Projet</span> 04 · <span data-i18n="wpp.k4"></span></p><h2 class="ws-title">STOP ESOD</h2><p class="ws-sub" data-i18n="wpp.sub4"></p><p class="ws-desc" data-i18n="wpp.d4"></p><ul class="ws-tags"><li class="ws-tag">WordPress</li><li class="ws-tag">Astra</li><li class="ws-tag">CSS3</li><li class="ws-tag">JavaScript</li><li class="ws-tag">Responsive Design</li><li class="ws-tag">SEO</li></ul><a href="https://www.stopesod.fr/" target="_blank" rel="noopener" class="ws-link"><span data-i18n="wpp.visit">Voir le site en ligne</span><svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M1 7h12M7 1l6 6-6 6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div></article>
+<article class="ws-block reveal"><div class="ws-visual"><span class="ws-num" aria-hidden="true">05</span><div class="ws-img"><img src="img/wp-photoprocapture.jpg" alt="PhotoproCapture – site vitrine d'un photographe à Mortagne-au-Perche" width="1024" height="602" loading="lazy"><span class="ws-badge-on" data-i18n="wpp.badge">Site vitrine</span></div></div><div class="ws-body reveal reveal-delay-1"><p class="ws-kicker"><span data-i18n="wpp.proj">Projet</span> 05 · <span data-i18n="wpp.k5"></span></p><h2 class="ws-title">PhotoproCapture</h2><p class="ws-sub" data-i18n="wpp.sub5"></p><p class="ws-desc" data-i18n="wpp.d5"></p><ul class="ws-tags"><li class="ws-tag">WordPress</li><li class="ws-tag">Astra</li><li class="ws-tag">CSS3</li><li class="ws-tag">JavaScript</li><li class="ws-tag">Responsive Design</li></ul><a href="https://www.photoprocapture.fr/" target="_blank" rel="noopener" class="ws-link"><span data-i18n="wpp.visit">Voir le site en ligne</span><svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M1 7h12M7 1l6 6-6 6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div></article>
+</div></section>
+<section class="section"><div class="container"><div class="wsp-cta reveal"><h2><span data-i18n="wpp.ctah1">Un projet WordPress</span><br><em data-i18n="wpp.ctah2">en tête ?</em></h2>
+<p data-i18n="wpp.ctap"></p><div class="wsp-btns"><a href="mailto:hassaniyosra@gmail.com" class="btn btn-primary" data-i18n="avail.cta1">Send an Email</a><a href="index.html" class="btn btn-outline" data-i18n="wpp.back">← Retour au portfolio</a></div></div></div></section>
+</main>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container">
+    <div class="ft-cta">
+      <h2><span data-i18n="contact.h2a">Let's build something</span> <em data-i18n="contact.h2b">remarkable</em></h2>
+      <a href="mailto:hassaniyosra@gmail.com" class="btn btn-primary" data-i18n="avail.cta1">Send an Email</a>
+    </div>
+    <div class="ft-grid">
+      <div class="ft-col"><div class="footer-logo-lg">Yosra<span>.</span></div><p class="footer-tagline" data-i18n="footer.tagline">Web Integrator & Front-End Developer crafting pixel-perfect experiences from Tunisia.</p>
+        <div class="ft-social"><a href="https://github.com/Yoss-lab" target="_blank" rel="noopener" aria-label="GitHub">GH</a><a href="https://www.linkedin.com/in/hassani-yosra/" target="_blank" rel="noopener" aria-label="LinkedIn">in</a><a href="https://yoss-lab.github.io/IA-portfolio/" target="_blank" rel="noopener" aria-label="Portfolio">↗</a></div></div>
+      <div class="ft-col"><h4 data-i18n="footer.nav">Navigate</h4><ul><li><a href="index.html#about" data-i18n="nav.about">About</a></li><li><a href="index.html#ai" data-i18n="ai.label">Modern Workflow</a></li><li><a href="index.html#experience" data-i18n="nav.exp">Experience</a></li><li><a href="index.html#skills" data-i18n="nav.skills">Skills</a></li><li><a href="index.html#projects" data-i18n="nav.projects">Projects</a></li><li><a href="index.html#certifications" data-i18n="certs.title">Certifications</a></li></ul></div>
+      <div class="ft-col"><h4 data-i18n="nav.services">Services</h4><ul><li><a href="index.html#services" data-i18n="srv1.t">WordPress Integration</a></li><li><a href="index.html#services" data-i18n="srv2.t">Figma to HTML</a></li><li><a href="index.html#services" data-i18n="srv3.t">Responsive Design</a></li><li><a href="index.html#services" data-i18n="srv4.t">Front-End Development</a></li><li><a href="index.html#services" data-i18n="srv5.t">Website Maintenance</a></li><li><a href="index.html#services" data-i18n="srv6.t">SEO Optimisation</a></li></ul></div>
+      <div class="ft-col"><h4 data-i18n="contact.label">Contact</h4><div class="ft-item"><span aria-hidden="true">✉</span><span>hassaniyosra@gmail.com</span></div><div class="ft-item"><span aria-hidden="true">📍</span><span data-i18n="avail.i5">Remote · Sousse, Tunisia · CET</span></div><div class="ft-item"><span aria-hidden="true">🤖</span><span data-i18n="footer.ai">AI: ChatGPT · Claude · HeyGen</span></div></div>
+    </div>
+    <div class="ft-mark" aria-hidden="true">Yosra Hassani</div>
+    <div class="ft-bottom"><p>© 2026 <strong>Yosra Hassani</strong> · <span data-i18n="footer.rights">All rights reserved</span></p><p><span data-i18n="footer.built">Built with</span> ♥ + AI</p><a href="#" class="ft-top" data-i18n="footer.top">Back to top ↑</a></div>
+  </div>
+</footer>
+
+<script>
+const T = {"en": {"ai.label": "Modern Workflow", "avail.cta1": "Send an Email", "avail.i5": "Remote · Sousse, Tunisia · CET", "certs.title": "Certifications", "contact.h2a": "Let's build something", "contact.h2b": "remarkable", "contact.label": "Get in Touch", "footer.ai": "AI: ChatGPT · Claude · HeyGen", "footer.built": "Built with", "footer.nav": "Navigate", "footer.rights": "All rights reserved", "footer.tagline": "Web Integrator & Front-End Developer crafting pixel-perfect experiences from Tunisia.", "footer.top": "Back to top ↑", "nav.about": "About", "nav.contact": "Contact", "nav.exp": "Experience", "nav.projects": "Projects", "nav.services": "Services", "nav.skills": "Skills", "nav.wp": "WordPress", "srv1.t": "WordPress Integration", "srv2.t": "Figma to HTML", "srv3.t": "Responsive Design", "srv4.t": "Front-End Development", "srv5.t": "Website Maintenance", "srv6.t": "SEO Optimisation", "wpp.back": "← Back to the portfolio", "wpp.badge": "Showcase site", "wpp.ctah1": "Got a WordPress project", "wpp.ctah2": "in mind?", "wpp.ctap": "I turn your mockups into professional, pixel-perfect, SEO-optimised websites.", "wpp.d1": "Presentation of a sewing workshop specialising in custom creations for babies and clothing alterations. The site showcases the work, the services and the craftsmanship through a soft, warm visual universe.", "wpp.d2": "Presentation of a local wine shop offering a selection of wines, beers and spirits. The site highlights the products, personalised advice and event services through a structured interface and a warm visual identity.", "wpp.d3": "Presentation of a law firm working in Montauban and within the jurisdiction of the Toulouse Court of Appeal. The site highlights the areas of practice, Maître Nathalie Marques's expertise and the ways to get in touch, through a professional and elegant interface.", "wpp.d4": "Presentation of a company specialising in pest control. The site presents the services, the responsible intervention methods, the environmental commitments and the geographic area covered, in a natural design in line with a sustainable approach to biodiversity.", "wpp.d5": "Presentation of a photographer's work and services. The site presents the services offered, examples of work and information about the studio, in a clean, immersive design that showcases the visual universe and the emotion of each session.", "wpp.desc": "Complete integration of custom websites, from the Figma mockup to the live site. Astra themes, Spectra builder, custom CSS and SEO optimisation on every project.", "wpp.h1a": "WordPress sites", "wpp.h1b": "delivered for clients", "wpp.k1": "Crafts & sewing", "wpp.k2": "Local business", "wpp.k3": "Legal profession", "wpp.k4": "Services & environment", "wpp.k5": "Photography", "wpp.label": "WordPress · Web integration", "wpp.proj": "Project", "wpp.s1": "Projects shown", "wpp.s2": "Years of experience", "wpp.s3": "Working languages", "wpp.stack": "Technologies", "wpp.sub1": "Showcase website – Sewing & custom creations", "wpp.sub2": "Showcase website – Wines, beers & spirits", "wpp.sub3": "Showcase website – Law firm", "wpp.sub4": "Showcase website – Pest control", "wpp.sub5": "Showcase website – Photographer", "wpp.visit": "Visit the live site"}, "fr": {"ai.label": "Workflow Moderne", "avail.cta1": "Envoyer un email", "avail.i5": "Remote · Sousse, Tunisie · CET", "certs.title": "Certifications", "contact.h2a": "Construisons quelque chose", "contact.h2b": "de remarquable", "contact.label": "Me contacter", "footer.ai": "Workflow IA : ChatGPT · Claude · HeyGen", "footer.built": "Réalisé avec", "footer.nav": "Navigation", "footer.rights": "Tous droits réservés", "footer.tagline": "Intégratrice Web & Développeuse Front-End depuis la Tunisie.", "footer.top": "Haut de page ↑", "nav.about": "À propos", "nav.contact": "Contact", "nav.exp": "Expérience", "nav.projects": "Projets", "nav.services": "Services", "nav.skills": "Compétences", "nav.wp": "WordPress", "srv1.t": "Intégration WordPress", "srv2.t": "Figma vers HTML", "srv3.t": "Design Responsive", "srv4.t": "Développement Front-End", "srv5.t": "Maintenance Web", "srv6.t": "Optimisation SEO", "wpp.back": "← Retour au portfolio", "wpp.badge": "Site vitrine", "wpp.ctah1": "Un projet WordPress", "wpp.ctah2": "en tête ?", "wpp.ctap": "Je transforme vos maquettes en sites professionnels, pixel-parfaits et optimisés SEO.", "wpp.d1": "Présentation d'un atelier de couture spécialisé dans les créations personnalisées pour bébés et les retouches de vêtements. Le site met en valeur les réalisations, les prestations et le savoir-faire artisanal à travers un univers visuel doux et chaleureux.", "wpp.d2": "Présentation d'une cave locale proposant une sélection de vins, bières et spiritueux. Le site met en valeur les produits, les conseils personnalisés et les prestations événementielles grâce à une interface structurée et une identité visuelle chaleureuse.", "wpp.d3": "Présentation d'un cabinet d'avocat intervenant à Montauban et dans le ressort de la Cour d'appel de Toulouse. Le site met en valeur les domaines d'intervention, les compétences de Maître Nathalie Marques et les moyens de contact, à travers une interface professionnelle et élégante.", "wpp.d4": "Présentation d'une entreprise spécialisée dans la régulation des nuisibles. Le site met en avant les différentes prestations, les méthodes d'intervention responsables, les engagements environnementaux et la zone géographique couverte. Design naturel en accord avec une approche durable de la biodiversité.", "wpp.d5": "Présentation du travail d'un photographe et de ses prestations. Le site met en avant les services proposés, des exemples de réalisations ainsi que des informations sur le studio, dans un design épuré et immersif qui valorise l'univers visuel et l'émotion de chaque séance.", "wpp.desc": "Intégration complète de sites sur mesure, de la maquette Figma au site en ligne. Thèmes Astra, constructeur Spectra, CSS personnalisé et optimisation SEO pour chaque projet.", "wpp.h1a": "Sites WordPress", "wpp.h1b": "livrés pour des clients", "wpp.k1": "Artisanat & couture", "wpp.k2": "Commerce local", "wpp.k3": "Profession libérale", "wpp.k4": "Services & environnement", "wpp.k5": "Photographie", "wpp.label": "WordPress · Intégration web", "wpp.proj": "Projet", "wpp.s1": "Projets présentés", "wpp.s2": "Ans d'expérience", "wpp.s3": "Langues de travail", "wpp.stack": "Technologies", "wpp.sub1": "Site vitrine – Couture et créations personnalisées", "wpp.sub2": "Site vitrine – Cave à vins, bières & spiritueux", "wpp.sub3": "Site vitrine – Cabinet d'avocat", "wpp.sub4": "Site vitrine – Régulation des nuisibles", "wpp.sub5": "Site vitrine – Photographe", "wpp.visit": "Voir le site en ligne"}, "ar": {"ai.label": "طريقة عمل حديثة", "avail.cta1": "أرسل بريدًا إلكترونيًا", "avail.i5": "عن بُعد · سوسة، تونس · توقيت وسط أوروبا", "certs.title": "الشهادات", "contact.h2a": "لنبنِ معًا شيئًا", "contact.h2b": "مميزًا", "contact.label": "تواصل معي", "footer.ai": "الذكاء الاصطناعي: ChatGPT · Claude · HeyGen", "footer.built": "صُنع بـ", "footer.nav": "التنقل", "footer.rights": "جميع الحقوق محفوظة", "footer.tagline": "مدمِجة ويب ومطوّرة واجهات أمامية، أصمّم تجارب رقمية دقيقة من تونس.", "footer.top": "أعلى الصفحة ↑", "nav.about": "من أنا", "nav.contact": "تواصل", "nav.exp": "الخبرة", "nav.projects": "المشاريع", "nav.services": "الخدمات", "nav.skills": "المهارات", "nav.wp": "WordPress", "srv1.t": "دمج WordPress", "srv2.t": "من Figma إلى HTML", "srv3.t": "التصميم المتجاوب", "srv4.t": "تطوير الواجهات الأمامية", "srv5.t": "صيانة المواقع", "srv6.t": "تحسين محركات البحث (SEO)", "wpp.back": "العودة إلى الموقع →", "wpp.badge": "موقع تعريفي", "wpp.ctah1": "هل لديك مشروع WordPress", "wpp.ctah2": "في بالك؟", "wpp.ctap": "أحوّل تصاميمك إلى مواقع احترافية بدقة البكسل ومحسّنة لمحركات البحث.", "wpp.d1": "عرض لورشة خياطة متخصصة في التصاميم المخصّصة للأطفال الرضّع وتعديل الملابس. يُبرز الموقع الأعمال والخدمات والمهارة الحِرفية ضمن عالم بصري ناعم ودافئ.", "wpp.d2": "عرض لمتجر محلي يقدّم تشكيلة من النبيذ والبيرة والمشروبات الروحية. يُبرز الموقع المنتجات والنصائح المخصّصة وخدمات المناسبات عبر واجهة منظّمة وهوية بصرية دافئة.", "wpp.d3": "عرض لمكتب محاماة يعمل في مونتوبان وضمن اختصاص محكمة الاستئناف في تولوز. يُبرز الموقع مجالات التدخل وكفاءات الأستاذة ناتالي ماركيس ووسائل التواصل، عبر واجهة احترافية وأنيقة.", "wpp.d4": "عرض لشركة متخصصة في مكافحة الآفات. يُبرز الموقع الخدمات المختلفة وأساليب التدخل المسؤولة والالتزامات البيئية والمنطقة الجغرافية المغطاة، بتصميم طبيعي ينسجم مع نهج مستدام تجاه التنوع البيولوجي.", "wpp.d5": "عرض لأعمال مصوّر فوتوغرافي وخدماته. يُبرز الموقع الخدمات المقدّمة ونماذج من الأعمال ومعلومات عن الاستوديو، بتصميم نقي وغامر يُظهر العالم البصري وعاطفة كل جلسة.", "wpp.desc": "دمج كامل لمواقع حسب الطلب، من تصميم Figma إلى الموقع المنشور. قوالب Astra ومنشئ Spectra وCSS مخصّص وتحسين SEO في كل مشروع.", "wpp.h1a": "مواقع WordPress", "wpp.h1b": "سُلِّمت لعملاء", "wpp.k1": "حِرَف وخياطة", "wpp.k2": "تجارة محلية", "wpp.k3": "مهنة حرة", "wpp.k4": "خدمات وبيئة", "wpp.k5": "تصوير", "wpp.label": "WordPress · دمج الويب", "wpp.proj": "المشروع", "wpp.s1": "مشاريع معروضة", "wpp.s2": "سنوات الخبرة", "wpp.s3": "لغات العمل", "wpp.stack": "التقنيات", "wpp.sub1": "موقع تعريفي – خياطة وتصاميم مخصّصة", "wpp.sub2": "موقع تعريفي – نبيذ وبيرة ومشروبات روحية", "wpp.sub3": "موقع تعريفي – مكتب محاماة", "wpp.sub4": "موقع تعريفي – مكافحة الآفات", "wpp.sub5": "موقع تعريفي – مصوّر فوتوغرافي", "wpp.visit": "زيارة الموقع"}};
+const META = {
+  en:['WordPress sites – Yosra Hassani | Web Integrator','WordPress websites built by Yosra Hassani, web integrator: showcase sites for craftspeople, professionals and local businesses.'],
+  fr:['Sites WordPress – Yosra Hassani | Intégratrice Web','Sites WordPress développés par Yosra Hassani, intégratrice web : sites vitrines sur mesure pour artisans, professionnels libéraux et commerces locaux.'],
+  ar:['مواقع WordPress – Yosra Hassani (يسرى حساني)','مواقع WordPress أنجزتها يسرى حساني، مدمِجة ويب: مواقع تعريفية حسب الطلب للحرفيين وأصحاب المهن الحرة والمتاجر المحلية.']
+};
+function setLang(lang, fade) {
+  const t = T[lang]; if (!t) return;
+  const swap = () => {
+    const root = document.documentElement; root.lang = lang; root.dir = lang === 'ar' ? 'rtl' : 'ltr';
+    if (lang === 'ar' && !document.getElementById('font-ar')) {
+      const l = document.createElement('link'); l.id = 'font-ar'; l.rel = 'stylesheet';
+      l.href = 'https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700&display=swap'; document.head.appendChild(l);
+    }
+    document.title = META[lang][0];
+    const d = document.querySelector('meta[name="description"]'); if (d) d.content = META[lang][1];
+    document.querySelectorAll('[data-i18n]').forEach(el => { const k = el.getAttribute('data-i18n'); if (t[k] != null) el.innerHTML = t[k].replace(/\n/g, '<br>'); });
+    document.querySelectorAll('[data-lang]').forEach(b => { const on = b.dataset.lang === lang; b.classList.toggle('active', on); b.setAttribute('aria-pressed', String(on)); });
+    try { localStorage.setItem('yh-lang', lang); } catch (e) {}
+    if (fade) requestAnimationFrame(() => document.body.classList.remove('fading'));
+  };
+  if (fade) { document.body.classList.add('fading'); setTimeout(swap, 180); } else swap();
+}
+document.querySelectorAll('[data-lang]').forEach(b => b.addEventListener('click', () => setLang(b.dataset.lang, true)));
+(function () {
+  let l = ''; try { l = localStorage.getItem('yh-lang') || ''; } catch (e) {}
+  if (!T[l]) { const n = (navigator.language || 'en').slice(0, 2); l = T[n] ? n : 'en'; }
+  setLang(l, false);
+})();
+const hdr = document.getElementById('site-header');
+window.addEventListener('scroll', () => hdr.classList.toggle('scrolled', scrollY > 40), {passive:true});
+const hb = document.getElementById('hamburger'), mm = document.getElementById('mobileMenu');
+hb.addEventListener('click', () => { const o = hb.classList.toggle('open'); mm.classList.toggle('open', o); hb.setAttribute('aria-expanded', String(o)); document.body.style.overflow = o ? 'hidden' : ''; });
+document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => { hb.classList.remove('open'); mm.classList.remove('open'); hb.setAttribute('aria-expanded', 'false'); document.body.style.overflow = ''; }));
+const ro = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); ro.unobserve(e.target); } }), {threshold:.1});
+document.querySelectorAll('.reveal').forEach(el => ro.observe(el));
+</script>
+</body>
+</html>
